@@ -1,0 +1,47 @@
+{
+  "Shringara": {
+    "valence": 0.7,
+    "arousal": 0.4,
+    "quadrant": "High Valence, Moderate Arousal"
+  },
+  "Hasya": {
+    "valence": 0.8,
+    "arousal": 0.7,
+    "quadrant": "High Valence, High Arousal"
+  },
+  "Karuna": {
+    "valence": -0.6,
+    "arousal": -0.3,
+    "quadrant": "Low Valence, Low Arousal"
+  },
+  "Raudra": {
+    "valence": -0.7,
+    "arousal": 0.9,
+    "quadrant": "Low Valence, Very High Arousal"
+  },
+  "Veera": {
+    "valence": 0.6,
+    "arousal": 0.8,
+    "quadrant": "High Valence, High Arousal"
+  },
+  "Bhayanaka": {
+    "valence": -0.8,
+    "arousal": 0.7,
+    "quadrant": "Low Valence, High Arousal"
+  },
+  "Bibhatsa": {
+    "valence": -0.9,
+    "arousal": 0.3,
+    "quadrant": "Very Low Valence, Moderate Arousal"
+  },
+  "Adbhuta": {
+    "valence": 0.5,
+    "arousal": 0.7,
+    "quadrant": "High Valence, High Arousal"
+  },
+  "Shanti": {
+    "valence": 0.2,
+    "arousal": -0.8,
+    "quadrant": "Mild Positive, Low Arousal"
+  }
+}

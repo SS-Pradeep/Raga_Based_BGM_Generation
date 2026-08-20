@@ -1,0 +1,340 @@
+{
+  "raga_rasa_lookup": {
+    "bhairav": {
+      "raga": "Bhairav",
+      "time_of_day": "dawn/sunrise",
+      "rasa_primary": "shanti",
+      "rasa_secondary": "shringara",
+      "notes": "Solemn, spiritual, devotional character; traditional concert-opening raga"
+    },
+    "ahir_bhairav": {
+      "raga": "Ahir Bhairav",
+      "time_of_day": "early morning",
+      "rasa_primary": "karuna",
+      "rasa_secondary": "shanti",
+      "notes": "Devotional-melancholic blend; commonly used in film for pathos/longing"
+    },
+    "ramkali": {
+      "raga": "Ramkali",
+      "time_of_day": "early morning (6-9am)",
+      "rasa_primary": "shringara",
+      "rasa_secondary": "karuna",
+      "notes": "Traditionally themed around persuasion/reconciliation between spouses"
+    },
+    "yaman": {
+      "raga": "Yaman",
+      "time_of_day": "evening (7-10pm)",
+      "rasa_primary": "shringara",
+      "rasa_secondary": null,
+      "notes": "Bright, romantic character"
+    },
+    "bhoopali": {
+      "raga": "Bhoopali",
+      "time_of_day": "evening",
+      "rasa_primary": "shanti",
+      "rasa_secondary": null,
+      "notes": "Simple, serene, beginner-associated calmness"
+    },
+    "malkauns": {
+      "raga": "Malkauns",
+      "time_of_day": "midnight",
+      "rasa_primary": "karuna",
+      "rasa_secondary": "shanti",
+      "notes": "Serious, meditative, introspective, mysterious; used for sleep/meditation contexts"
+    },
+    "darbari_kanada": {
+      "raga": "Darbari Kanada",
+      "time_of_day": "after midnight",
+      "rasa_primary": "karuna",
+      "rasa_secondary": "veera",
+      "notes": "Majestic, somber, grandeur combined with deep emotion"
+    },
+    "bageshree": {
+      "raga": "Bageshree",
+      "time_of_day": "late night",
+      "rasa_primary": "shringara",
+      "rasa_secondary": "karuna",
+      "notes": "Longing and devotion; deep emotional/spiritual character"
+    },
+    "keeravani": {
+      "raga": "Keeravani",
+      "time_of_day": "late night",
+      "rasa_primary": "adbhuta",
+      "rasa_secondary": "karuna",
+      "notes": "Hauntingly beautiful; mystery and introspection"
+    },
+    "kafi": {
+      "raga": "Kafi",
+      "time_of_day": "midday/afternoon",
+      "rasa_primary": "hasya",
+      "rasa_secondary": "shringara",
+      "notes": "Folk-associated, lighter character"
+    },
+    "sarang": {
+      "raga": "Sarang",
+      "time_of_day": "afternoon",
+      "rasa_primary": "shanti",
+      "rasa_secondary": null,
+      "notes": "Used for stress relief in modern pedagogical sources"
+    },
+    "Kanakangi": {
+      "raga": "Kanakangi",
+      "time_of_day": "morning",
+      "rasa_primary": "shanti",
+      "rasa_secondary": null,
+      "notes": "First melakarta raga; meditative and serene"
+    },
+    "Abheri": {
+      "raga": "Abheri",
+      "time_of_day": null,
+      "rasa_primary": "adbhuta",
+      "rasa_secondary": null,
+      "notes": "Raga-Rasa association based on Indian Classical Music domain expert knowledge."
+    },
+    "Bhimpalasi": {
+      "raga": "Bhimpalasi",
+      "time_of_day": null,
+      "rasa_primary": "adbhuta",
+      "rasa_secondary": null,
+      "notes": "Raga-Rasa association based on Indian Classical Music domain expert knowledge."
+    },
+    "Arabhi": {
+      "raga": "Arabhi",
+      "time_of_day": null,
+      "rasa_primary": "adbhuta",
+      "rasa_secondary": null,
+      "notes": "Raga-Rasa association based on Indian Classical Music domain expert knowledge."
+    },
+    "Desh": {
+      "raga": "Desh",
+      "time_of_day": null,
+      "rasa_primary": "adbhuta",
+      "rasa_secondary": null,
+      "notes": "Raga-Rasa association based on Indian Classical Music domain expert knowledge."
+    },
+    "Hindola": {
+      "raga": "Hindola",
+      "time_of_day": null,
+      "rasa_primary": "adbhuta",
+      "rasa_secondary": null,
+      "notes": "Raga-Rasa association based on Indian Classical Music domain expert knowledge."
+    },
+    "Malayamarutham": {
+      "raga": "Malayamarutham",
+      "time_of_day": null,
+      "rasa_primary": "adbhuta",
+      "rasa_secondary": null,
+      "notes": "Raga-Rasa association based on Indian Classical Music domain expert knowledge."
+    },
+    "Aathana": {
+      "raga": "Aathana",
+      "time_of_day": null,
+      "rasa_primary": "hasya",
+      "rasa_secondary": null,
+      "notes": "Raga-Rasa association based on Indian Classical Music domain expert knowledge."
+    },
+    "Kuntalavarali": {
+      "raga": "Kuntalavarali",
+      "time_of_day": null,
+      "rasa_primary": "hasya",
+      "rasa_secondary": null,
+      "notes": "Raga-Rasa association based on Indian Classical Music domain expert knowledge."
+    },
+    "Reethigowla": {
+      "raga": "Reethigowla",
+      "time_of_day": null,
+      "rasa_primary": "hasya",
+      "rasa_secondary": null,
+      "notes": "Raga-Rasa association based on Indian Classical Music domain expert knowledge."
+    },
+    "Shankarabharanam": {
+      "raga": "Shankarabharanam",
+      "time_of_day": null,
+      "rasa_primary": "hasya",
+      "rasa_secondary": null,
+      "notes": "Raga-Rasa association based on Indian Classical Music domain expert knowledge."
+    },
+    "Abhibairav": {
+      "raga": "Abhibairav",
+      "time_of_day": null,
+      "rasa_primary": "karuna",
+      "rasa_secondary": null,
+      "notes": "Raga-Rasa association based on Indian Classical Music domain expert knowledge."
+    },
+    "Kanada": {
+      "raga": "Kanada",
+      "time_of_day": null,
+      "rasa_primary": "karuna",
+      "rasa_secondary": null,
+      "notes": "Raga-Rasa association based on Indian Classical Music domain expert knowledge."
+    },
+    "Lalith": {
+      "raga": "Lalith",
+      "time_of_day": null,
+      "rasa_primary": "karuna",
+      "rasa_secondary": null,
+      "notes": "Raga-Rasa association based on Indian Classical Music domain expert knowledge."
+    },
+    "Madhuvanti": {
+      "raga": "Madhuvanti",
+      "time_of_day": null,
+      "rasa_primary": "karuna",
+      "rasa_secondary": null,
+      "notes": "Raga-Rasa association based on Indian Classical Music domain expert knowledge."
+    },
+    "Punnagavarali": {
+      "raga": "Punnagavarali",
+      "time_of_day": null,
+      "rasa_primary": "karuna",
+      "rasa_secondary": null,
+      "notes": "Raga-Rasa association based on Indian Classical Music domain expert knowledge."
+    },
+    "Shivaranjani": {
+      "raga": "Shivaranjani",
+      "time_of_day": null,
+      "rasa_primary": "karuna",
+      "rasa_secondary": null,
+      "notes": "Raga-Rasa association based on Indian Classical Music domain expert knowledge."
+    },
+    "Shubhapantuvarali": {
+      "raga": "Shubhapantuvarali",
+      "time_of_day": null,
+      "rasa_primary": "karuna",
+      "rasa_secondary": null,
+      "notes": "Raga-Rasa association based on Indian Classical Music domain expert knowledge."
+    },
+    "Kalavathi/Valachi": {
+      "raga": "Kalavathi/Valachi",
+      "time_of_day": null,
+      "rasa_primary": "shanti",
+      "rasa_secondary": null,
+      "notes": "Raga-Rasa association based on Indian Classical Music domain expert knowledge."
+    },
+    "Mayamalavagowla": {
+      "raga": "Mayamalavagowla",
+      "time_of_day": null,
+      "rasa_primary": "shanti",
+      "rasa_secondary": null,
+      "notes": "Raga-Rasa association based on Indian Classical Music domain expert knowledge."
+    },
+    "Sama": {
+      "raga": "Sama",
+      "time_of_day": null,
+      "rasa_primary": "shanti",
+      "rasa_secondary": null,
+      "notes": "Raga-Rasa association based on Indian Classical Music domain expert knowledge."
+    },
+    "Shuddha Saveri": {
+      "raga": "Shuddha Saveri",
+      "time_of_day": null,
+      "rasa_primary": "shanti",
+      "rasa_secondary": null,
+      "notes": "Raga-Rasa association based on Indian Classical Music domain expert knowledge."
+    },
+    "Durga": {
+      "raga": "Durga",
+      "time_of_day": null,
+      "rasa_primary": "shanti",
+      "rasa_secondary": null,
+      "notes": "Raga-Rasa association based on Indian Classical Music domain expert knowledge."
+    },
+    "Sindhu Bhairavi": {
+      "raga": "Sindhu Bhairavi",
+      "time_of_day": null,
+      "rasa_primary": "shanti",
+      "rasa_secondary": null,
+      "notes": "Raga-Rasa association based on Indian Classical Music domain expert knowledge."
+    },
+    "Yadhukula Kambhoji": {
+      "raga": "Yadhukula Kambhoji",
+      "time_of_day": null,
+      "rasa_primary": "shanti",
+      "rasa_secondary": null,
+      "notes": "Raga-Rasa association based on Indian Classical Music domain expert knowledge."
+    },
+    "Behag": {
+      "raga": "Behag",
+      "time_of_day": null,
+      "rasa_primary": "shringara",
+      "rasa_secondary": null,
+      "notes": "Raga-Rasa association based on Indian Classical Music domain expert knowledge."
+    },
+    "Brindavani": {
+      "raga": "Brindavani",
+      "time_of_day": null,
+      "rasa_primary": "shringara",
+      "rasa_secondary": null,
+      "notes": "Raga-Rasa association based on Indian Classical Music domain expert knowledge."
+    },
+    "Kalyani": {
+      "raga": "Kalyani",
+      "time_of_day": null,
+      "rasa_primary": "shringara",
+      "rasa_secondary": null,
+      "notes": "Raga-Rasa association based on Indian Classical Music domain expert knowledge."
+    },
+    "Kamas": {
+      "raga": "Kamas",
+      "time_of_day": null,
+      "rasa_primary": "shringara",
+      "rasa_secondary": null,
+      "notes": "Raga-Rasa association based on Indian Classical Music domain expert knowledge."
+    },
+    "Kapi": {
+      "raga": "Kapi",
+      "time_of_day": null,
+      "rasa_primary": "shringara",
+      "rasa_secondary": null,
+      "notes": "Raga-Rasa association based on Indian Classical Music domain expert knowledge."
+    },
+    "Karaharapriya": {
+      "raga": "Karaharapriya",
+      "time_of_day": null,
+      "rasa_primary": "shringara",
+      "rasa_secondary": null,
+      "notes": "Raga-Rasa association based on Indian Classical Music domain expert knowledge."
+    },
+    "Pahadi": {
+      "raga": "Pahadi",
+      "time_of_day": null,
+      "rasa_primary": "shringara",
+      "rasa_secondary": null,
+      "notes": "Raga-Rasa association based on Indian Classical Music domain expert knowledge."
+    },
+    "Yaman Kalyani": {
+      "raga": "Yaman Kalyani",
+      "time_of_day": null,
+      "rasa_primary": "shringara",
+      "rasa_secondary": null,
+      "notes": "Raga-Rasa association based on Indian Classical Music domain expert knowledge."
+    },
+    "Kedaragowla": {
+      "raga": "Kedaragowla",
+      "time_of_day": null,
+      "rasa_primary": "veera",
+      "rasa_secondary": null,
+      "notes": "Raga-Rasa association based on Indian Classical Music domain expert knowledge."
+    },
+    "Madhyamavathi": {
+      "raga": "Madhyamavathi",
+      "time_of_day": null,
+      "rasa_primary": "veera",
+      "rasa_secondary": null,
+      "notes": "Raga-Rasa association based on Indian Classical Music domain expert knowledge."
+    },
+    "Meghamalhar": {
+      "raga": "Meghamalhar",
+      "time_of_day": null,
+      "rasa_primary": "veera",
+      "rasa_secondary": null,
+      "notes": "Raga-Rasa association based on Indian Classical Music domain expert knowledge."
+    },
+    "Mohana": {
+      "raga": "Mohana",
+      "time_of_day": null,
+      "rasa_primary": "veera",
+      "rasa_secondary": null,
+      "notes": "Raga-Rasa association based on Indian Classical Music domain expert knowledge."
+    }
+  }
+}
