@@ -335,6 +335,20 @@
       "rasa_primary": "veera",
       "rasa_secondary": null,
       "notes": "Raga-Rasa association based on Indian Classical Music domain expert knowledge."
+    },
+    "Sanharabharanam": {
+      "raga": "Sanharabharanam",
+      "time_of_day": null,
+      "rasa_primary": "hasya",
+      "rasa_secondary": null,
+      "notes": "Alias of Shankarabharanam matching the dataset/Raga folder spelling."
+    },
+    "Sindhubhairavi": {
+      "raga": "Sindhubhairavi",
+      "time_of_day": null,
+      "rasa_primary": "shanti",
+      "rasa_secondary": null,
+      "notes": "Alias of Sindhu Bhairavi matching the dataset/Raga folder spelling."
     }
   }
 }

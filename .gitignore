@@ -1,0 +1,10 @@
+# Raw video dataset -- large binary media, not meant for git
+dataset/
+
+# Python virtual environment
+.venv/
+
+# Python / Jupyter cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
